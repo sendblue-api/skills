@@ -1,6 +1,6 @@
 ---
 name: sendblue-messaging
-description: Send authorized one-to-one messages, read replies, and check delivery or messaging health through a connected Sendblue MCP workspace.
+description: Send authorized iMessage, RCS, and SMS text messages, read replies, and check delivery or messaging health through a connected Sendblue MCP workspace.
 ---
 
 # Sendblue messaging
